@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d">
+  <title id="t">Two extremes and the middle ground</title>
+  <desc id="d">A split illustration. The left panel in gold shows a rising sun labeled AI will save us. The right panel in red shows a storm cloud labeled AI will destroy us. A blue band between them is labeled what is actually happening.</desc>
+  <rect width="900" height="380" fill="#faf7f0"/>
+  <rect width="300" height="380" fill="#fbf0d4"/>
+  <rect x="600" width="300" height="380" fill="#fbe3e0"/>
+  <rect x="300" width="300" height="380" fill="#e0ecf9"/>
+  <!-- Hype: sun -->
+  <g transform="translate(150 150)">
+    <circle r="50" fill="#e0a21b"/>
+    <g stroke="#b87800" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="-70" x2="0" y2="-92"/><line x1="0" y1="70" x2="0" y2="92"/>
+      <line x1="-70" y1="0" x2="-92" y2="0"/><line x1="70" y1="0" x2="92" y2="0"/>
+      <line x1="-50" y1="-50" x2="-65" y2="-65"/><line x1="50" y1="-50" x2="65" y2="-65"/>
+      <line x1="-50" y1="50" x2="-65" y2="65"/><line x1="50" y1="50" x2="65" y2="65"/>
+    </g>
+  </g>
+  <text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#7a4f00">"AI will save us"</text>
+  <text x="150" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#7a4f00">HYPE</text>
+  <!-- Doom: storm -->
+  <g transform="translate(750 150)">
+    <ellipse cx="-30" cy="0" rx="48" ry="32" fill="#6b2b27"/>
+    <ellipse cx="25" cy="-12" rx="55" ry="38" fill="#7d3430"/>
+    <ellipse cx="45" cy="14" rx="48" ry="30" fill="#6b2b27"/>
+    <rect x="-70" y="10" width="170" height="30" fill="#6b2b27"/>
+    <polygon points="10,35 -8,70 6,70 -6,100 30,56 14,56 24,35" fill="#f2c94c"/>
+  </g>
+  <text x="750" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#8c1d17">"AI will destroy us"</text>
+  <text x="750" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#8c1d17">PANIC</text>
+  <!-- Reality: magnifier -->
+  <g transform="translate(450 150)">
+    <circle r="52" fill="#fff" stroke="#1f5fa8" stroke-width="10"/>
+    <line x1="38" y1="38" x2="85" y2="85" stroke="#1f5fa8" stroke-width="14" stroke-linecap="round"/>
+    <g stroke="#1f5fa8" stroke-width="5" stroke-linecap="round"><line x1="-26" y1="-10" x2="26" y2="-10"/><line x1="-26" y1="6" x2="14" y2="6"/><line x1="-26" y1="22" x2="26" y2="22"/></g>
+  </g>
+  <text x="450" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#174a84">What is happening?</text>
+  <text x="450" y="332" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#174a84">EVIDENCE</text>
+</svg>

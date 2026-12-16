@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="t d">
+  <title id="t">Two ways to use the same AI tool</title>
+  <desc id="d">Two panels showing the same tool used two ways. Left: AI as a thinking partner, where the student asks for feedback and then makes their own decisions. Right: AI as a replacement, where the student copies an answer without reading it.</desc>
+  <rect width="900" height="340" fill="#faf7f0"/>
+  <rect x="20" y="20" width="415" height="300" rx="16" fill="#e0ecf9"/>
+  <rect x="465" y="20" width="415" height="300" rx="16" fill="#fbe3e0"/>
+  <text x="227" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#174a84">AI as a thinking partner</text>
+  <text x="672" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#8c1d17">AI as a replacement</text>
+  <!-- Left flow -->
+  <g font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="50" y="95" width="150" height="48" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/><text x="125" y="125" fill="#174a84">Ask for feedback</text>
+    <rect x="255" y="95" width="150" height="48" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/><text x="330" y="125" fill="#174a84">Question it</text>
+    <rect x="50" y="200" width="150" height="48" rx="10" fill="#fff" stroke="#1f5fa8" stroke-width="2"/><text x="125" y="230" fill="#174a84">Decide for yourself</text>
+    <rect x="255" y="200" width="150" height="48" rx="10" fill="#1f5fa8"/><text x="330" y="230" fill="#fff">You learned</text>
+    <path d="M200 119 H255 M330 143 V172 H125 V200 M200 224 H255" stroke="#1f5fa8" stroke-width="3" fill="none"/>
+  </g>
+  <!-- Right flow -->
+  <g font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="495" y="95" width="150" height="48" rx="10" fill="#fff" stroke="#b3261e" stroke-width="2"/><text x="570" y="125" fill="#8c1d17">Paste the prompt</text>
+    <rect x="700" y="95" width="150" height="48" rx="10" fill="#fff" stroke="#b3261e" stroke-width="2"/><text x="775" y="125" fill="#8c1d17">Copy the answer</text>
+    <rect x="595" y="200" width="150" height="48" rx="10" fill="#b3261e"/><text x="670" y="230" fill="#fff">Nothing learned</text>
+    <path d="M645 119 H700 M775 143 V172 H670 V200" stroke="#b3261e" stroke-width="3" fill="none"/>
+  </g>
+  <text x="450" y="312" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#5a5f6b">Same tool, very different outcomes</text>
+</svg>
